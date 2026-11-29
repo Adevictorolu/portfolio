@@ -1,5 +1,131 @@
 [
   {
+    "id": "pinterest-1077064067162127905",
+    "title": "Editorial Key Visual #1",
+    "category": "Social Media",
+    "imagePath": "assets/portfolio/pinterest/e737eeb5ef084353c4830930a405f628.jpg",
+    "caption": "Bold typographic composition and high-contrast lighting crafted for instant feed authority.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": true,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127905/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127901",
+    "title": "Brand Campaign Artwork #2",
+    "category": "Corporate",
+    "imagePath": "assets/portfolio/pinterest/1c7c880d9243f2547f7d5fcf96538aba.jpg",
+    "caption": "Strategic commercial layout designed to elevate brand perception and audience trust.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": true,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127901/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127864",
+    "title": "Visual Identity Showcase #3",
+    "category": "Branding",
+    "imagePath": "assets/portfolio/pinterest/e182275a541fe20105221ec67e32ad4f.jpg",
+    "caption": "Modern brand identity composition engineered for clarity across digital and print touchpoints.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": true,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127864/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127859",
+    "title": "Event Spotlight Poster #4",
+    "category": "Event Flyers",
+    "imagePath": "assets/portfolio/pinterest/32b00e4d33ffcbc12a0119230b71462d.jpg",
+    "caption": "Dynamic promotional artwork structured for rapid mobile readability and engagement.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": false,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127859/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127855",
+    "title": "Ministry Encounter Graphic #5",
+    "category": "Church & Ministry",
+    "imagePath": "assets/portfolio/pinterest/45159a6f3aebd0c1588752cc980c1fa3.jpg",
+    "caption": "Dignified ministry visual crafted with bold typographic hierarchy and atmospheric lighting.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": false,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127855/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127843",
+    "title": "Milestone Tribute Design #6",
+    "category": "Celebrations",
+    "imagePath": "assets/portfolio/pinterest/56423cd031de2f6ac52d94ada4bcfdad.jpg",
+    "caption": "Commemorative portrait composition finished with refined color grading and custom type.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": false,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127843/",
+    "isFromPinterest": true
+  },
+  {
     "id": "pinterest-1077064067161948687",
     "title": "A Birthday Design",
     "category": "Celebrations",
@@ -16,7 +142,7 @@
       "Adobe Lightroom",
       "Affinity"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "sourceUrl": "https://www.pinterest.com/pin/1077064067161948687/",
     "isFromPinterest": true
   },
@@ -37,7 +163,7 @@
       "Adobe Lightroom",
       "Affinity"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "sourceUrl": "https://www.pinterest.com/pin/1077064067161791072/",
     "isFromPinterest": true
   },
@@ -58,7 +184,7 @@
       "Adobe Lightroom",
       "Affinity"
     ],
-    "isFeatured": true,
+    "isFeatured": false,
     "sourceUrl": "https://www.pinterest.com/pin/1077064067161791055/",
     "isFromPinterest": true
   },
@@ -396,111 +522,6 @@
     ],
     "isFeatured": false,
     "sourceUrl": "https://www.pinterest.com/pin/1077064067160700098/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067160700095",
-    "title": "Olits Enterprise — Beverage Distributors",
-    "category": "Corporate",
-    "imagePath": "assets/portfolio/pinterest/8e4c7938c97b836083621d7c5a61079b.jpg",
-    "caption": "Clean retail product display flyer for soft drinks, bottled water, and yogurt distribution.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067160700095/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067160700093",
-    "title": "Eva Heavenly Collection & Store",
-    "category": "Corporate",
-    "imagePath": "assets/portfolio/pinterest/671b006c124156776935f0b3028fd93f.jpg",
-    "caption": "Structured multi-grid retail flyer showcasing footwear, bags, and cosmetics in Festac Town.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067160700093/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067160700090",
-    "title": "The Grinding Continues — AVO Media",
-    "category": "Social Media",
-    "imagePath": "assets/portfolio/pinterest/61a8fb9e9d6a45fdeb2e4e6bd295bd62.jpg",
-    "caption": "3D character tug-of-war artwork spotlighting AVO Media's relentless creative delivery.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067160700090/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067160700086",
-    "title": "Thank You Messi 2006–2026 (Gold Edition)",
-    "category": "Social Media",
-    "imagePath": "assets/portfolio/pinterest/bfd5b028ff564e15baafab3416f9c20c.jpg",
-    "caption": "Warm stadium gold sports poster celebrating Lionel Messi's international legacy.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067160700086/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067160700058",
-    "title": "Thank You Messi 2006–2026 (Noir Edition)",
-    "category": "Social Media",
-    "imagePath": "assets/portfolio/pinterest/5c3acd202db078d4f0db576b4654bc19.jpg",
-    "caption": "High-contrast monochrome and Argentina blue tribute graphic honoring Lionel Messi.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067160700058/",
     "isFromPinterest": true
   }
 ]
