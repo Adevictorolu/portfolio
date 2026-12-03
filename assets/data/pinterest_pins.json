@@ -1,9 +1,9 @@
 [
   {
-    "id": "pinterest-1077064067162127905",
+    "id": "pinterest-1077064067162224801",
     "title": "Editorial Key Visual #1",
     "category": "Social Media",
-    "imagePath": "assets/portfolio/pinterest/e737eeb5ef084353c4830930a405f628.jpg",
+    "imagePath": "assets/portfolio/pinterest/447b2b0f09b66f6f8fd3b2f6f073f923.jpg",
     "caption": "Bold typographic composition and high-contrast lighting crafted for instant feed authority.",
     "client": "AVO Media • Pinterest",
     "year": "2026",
@@ -17,14 +17,14 @@
       "Affinity"
     ],
     "isFeatured": true,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127905/",
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162224801/",
     "isFromPinterest": true
   },
   {
-    "id": "pinterest-1077064067162127901",
+    "id": "pinterest-1077064067162224793",
     "title": "Brand Campaign Artwork #2",
     "category": "Corporate",
-    "imagePath": "assets/portfolio/pinterest/1c7c880d9243f2547f7d5fcf96538aba.jpg",
+    "imagePath": "assets/portfolio/pinterest/4d9efab463b9dc76b12838af75834889.jpg",
     "caption": "Strategic commercial layout designed to elevate brand perception and audience trust.",
     "client": "AVO Media • Pinterest",
     "year": "2026",
@@ -38,14 +38,14 @@
       "Affinity"
     ],
     "isFeatured": true,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127901/",
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162224793/",
     "isFromPinterest": true
   },
   {
-    "id": "pinterest-1077064067162127864",
+    "id": "pinterest-1077064067162224789",
     "title": "Visual Identity Showcase #3",
     "category": "Branding",
-    "imagePath": "assets/portfolio/pinterest/e182275a541fe20105221ec67e32ad4f.jpg",
+    "imagePath": "assets/portfolio/pinterest/8f76d73c829be23b686179068a21578a.jpg",
     "caption": "Modern brand identity composition engineered for clarity across digital and print touchpoints.",
     "client": "AVO Media • Pinterest",
     "year": "2026",
@@ -59,15 +59,78 @@
       "Affinity"
     ],
     "isFeatured": true,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162224789/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127905",
+    "title": "Event Spotlight Poster #4",
+    "category": "Event Flyers",
+    "imagePath": "assets/portfolio/pinterest/e737eeb5ef084353c4830930a405f628.jpg",
+    "caption": "Dynamic promotional artwork structured for rapid mobile readability and engagement.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": false,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127905/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127901",
+    "title": "Ministry Encounter Graphic #5",
+    "category": "Church & Ministry",
+    "imagePath": "assets/portfolio/pinterest/1c7c880d9243f2547f7d5fcf96538aba.jpg",
+    "caption": "Dignified ministry visual crafted with bold typographic hierarchy and atmospheric lighting.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": false,
+    "sourceUrl": "https://www.pinterest.com/pin/1077064067162127901/",
+    "isFromPinterest": true
+  },
+  {
+    "id": "pinterest-1077064067162127864",
+    "title": "Milestone Tribute Design #6",
+    "category": "Celebrations",
+    "imagePath": "assets/portfolio/pinterest/e182275a541fe20105221ec67e32ad4f.jpg",
+    "caption": "Commemorative portrait composition finished with refined color grading and custom type.",
+    "client": "AVO Media • Pinterest",
+    "year": "2026",
+    "deliverables": [
+      "High-Res Visual",
+      "Digital & Print"
+    ],
+    "tools": [
+      "Photoshop",
+      "Adobe Lightroom",
+      "Affinity"
+    ],
+    "isFeatured": false,
     "sourceUrl": "https://www.pinterest.com/pin/1077064067162127864/",
     "isFromPinterest": true
   },
   {
     "id": "pinterest-1077064067162127859",
-    "title": "Event Spotlight Poster #4",
-    "category": "Event Flyers",
+    "title": "Editorial Key Visual #7",
+    "category": "Social Media",
     "imagePath": "assets/portfolio/pinterest/32b00e4d33ffcbc12a0119230b71462d.jpg",
-    "caption": "Dynamic promotional artwork structured for rapid mobile readability and engagement.",
+    "caption": "Bold typographic composition and high-contrast lighting crafted for instant feed authority.",
     "client": "AVO Media • Pinterest",
     "year": "2026",
     "deliverables": [
@@ -85,10 +148,10 @@
   },
   {
     "id": "pinterest-1077064067162127855",
-    "title": "Ministry Encounter Graphic #5",
-    "category": "Church & Ministry",
+    "title": "Brand Campaign Artwork #8",
+    "category": "Corporate",
     "imagePath": "assets/portfolio/pinterest/45159a6f3aebd0c1588752cc980c1fa3.jpg",
-    "caption": "Dignified ministry visual crafted with bold typographic hierarchy and atmospheric lighting.",
+    "caption": "Strategic commercial layout designed to elevate brand perception and audience trust.",
     "client": "AVO Media • Pinterest",
     "year": "2026",
     "deliverables": [
@@ -106,10 +169,10 @@
   },
   {
     "id": "pinterest-1077064067162127843",
-    "title": "Milestone Tribute Design #6",
-    "category": "Celebrations",
+    "title": "Visual Identity Showcase #9",
+    "category": "Branding",
     "imagePath": "assets/portfolio/pinterest/56423cd031de2f6ac52d94ada4bcfdad.jpg",
-    "caption": "Commemorative portrait composition finished with refined color grading and custom type.",
+    "caption": "Modern brand identity composition engineered for clarity across digital and print touchpoints.",
     "client": "AVO Media • Pinterest",
     "year": "2026",
     "deliverables": [
@@ -130,7 +193,7 @@
     "title": "A Birthday Design",
     "category": "Celebrations",
     "imagePath": "assets/portfolio/pinterest/8bb4639636277c5bf758f3f5ef7adbfc.jpg",
-    "caption": "Bespoke commemorative portrait composition with refined color grading and custom lettering.",
+    "caption": "Dynamic promotional artwork structured for rapid mobile readability and engagement.",
     "client": "AVO Media • Pinterest",
     "year": "2026",
     "deliverables": [
@@ -459,69 +522,6 @@
     ],
     "isFeatured": false,
     "sourceUrl": "https://www.pinterest.com/pin/1077064067161691621/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067161691613",
-    "title": "Avotek App — Official Launch Creative",
-    "category": "Social Media",
-    "imagePath": "assets/portfolio/pinterest/8da929030e54314cedd1e5bf29ca4753.jpg",
-    "caption": "Dual-phone fintech app showcase announcing instant wallet funding and bill payments.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067161691613/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067161691597",
-    "title": "Avotek Is Back — Fintech Campaign",
-    "category": "Social Media",
-    "imagePath": "assets/portfolio/pinterest/baa61e902bf384c0f8baf2c7add5c52b.jpg",
-    "caption": "High-energy product relaunch poster for Avotek's bill payment and e-pin platform.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067161691597/",
-    "isFromPinterest": true
-  },
-  {
-    "id": "pinterest-1077064067160700098",
-    "title": "Nigeria @ 66 Independence Tribute",
-    "category": "Social Media",
-    "imagePath": "assets/portfolio/pinterest/e104cdfaab0ee5efbfc47fb440444e8d.jpg",
-    "caption": "Rock-cave silhouette of Nigeria's map paired with emerald flag drapery and stadium backdrop.",
-    "client": "AVO Media • Pinterest",
-    "year": "2026",
-    "deliverables": [
-      "High-Res Visual",
-      "Digital & Print"
-    ],
-    "tools": [
-      "Photoshop",
-      "Adobe Lightroom",
-      "Affinity"
-    ],
-    "isFeatured": false,
-    "sourceUrl": "https://www.pinterest.com/pin/1077064067160700098/",
     "isFromPinterest": true
   }
 ]
